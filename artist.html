@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html><head><script src="https://cdn.tailwindcss.com"></script></head>
+<body class="bg-black text-white p-10">
+<div id="profile" class="glass max-w-xl mx-auto"></div>
+<script src="js/artists.js"></script>
+<script>
+const id=new URLSearchParams(location.search).get('id');
+const a=ARTISTS.find(x=>x.id==id);
+profile.innerHTML=`<img src="${a.img}" class="mb-4"><h1>${a.name}</h1>
+<p>Billboard: ${a.stats.billboard}</p><p>Streams: ${a.stats.streams}B</p>`;
+</script>
+</body></html>
